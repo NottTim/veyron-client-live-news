@@ -8,7 +8,7 @@ How it works:
 
     "tag": "...", //The Tag of the News
 
-    "title": "...", //The Title of the news
+    "title": "...", //The Title of the News
 
     "text": "...", //Text over the Image
 
