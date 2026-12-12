@@ -4,9 +4,8 @@
       "date": "2026-12-12",
       "tag": "TEST 2",
       "title": "TEST NEW REPOSITORIE",
-      "image": "https://github.com/NottTim/veyronclient-news-images/blob/main/200w.gif?raw=true",
-      "text": "",
-      "text2": "test if under text is working"
+      "text2": "test if under text is working",
+      "image": "https://github.com/NottTim/veyronclient-news-images/blob/main/200w.gif?raw=true"
     },
     {
       "date": "2026-12-12",
@@ -18,14 +17,13 @@
       "date": "2026-12-11",
       "tag": "Media Player",
       "title": "We are working on a flying Lyrics mod for Veyron",
-      "image": "https://github.com/NottTim/veyronclient-news-images/blob/main/Screenshot%202026-12-11%20234439.png?raw=true",
-      "text": ""
+      "image": "https://github.com/NottTim/veyronclient-news-images/blob/main/Screenshot%202026-12-11%20234439.png?raw=true"
     },
     {
       "date": "2026-12-11",
       "tag": "Discord",
       "title": "Our Discord server",
-      "text": "Join us for support and announcements.",
+      "text2": "Join us for support and announcements!!!",
       "url": "https://discord.gg/6qjPGkfhjS",
       "image": "https://github.com/NottTim/veyronclient-news-images/blob/main/2y94rgbqas691.jpg?raw=true"
     },
