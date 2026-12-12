@@ -2,8 +2,9 @@
   "news": [
     {
       "date": "2026-12-13",
-      "tag": "TEST2",
+      "tag": "TEST",
       "title": "TEST NEW REPOSITORIE",
+      "text": "test upper text",
       "text2": "test if under text is working",
       "image": "https://github.com/NottTim/veyronclient-news-images/blob/main/200w.gif?raw=true"
     },
