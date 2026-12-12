@@ -4,18 +4,18 @@ How it works:
 
 {
 
-  "date": "Year-Month-Day", //Date when the news was released
+    "date": "Year-Month-Day", //Date when the news was released
 
-  "tag": "...", //The Tag of the News
+    "tag": "...", //The Tag of the News
 
-  "title": "...", //The Title of the news
+    "title": "...", //The Title of the news
 
-  "text": "...", //Text over the Image
+    "text": "...", //Text over the Image
 
-  "text2": "...", //Text under the Image
+    "text2": "...", //Text under the Image
 
-  "url": "https:/...", //link for a redirect
+    "url": "https:/...", //link for a redirect
 
-  "image": "https://..." //Image URL
+    "image": "https://..." //Image URL
 
 }
