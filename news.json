@@ -1,11 +1,11 @@
 {
   "news": [
     {
-      "date": "2026-12-13",
-      "tag": "TEST",
-      "title": "TEST NEW REPOSITORIE",
-      "text": "test upper text",
-      "text2": "test if under text is working",
+      "date": "2026-12-12",
+      "tag": "Update",
+      "title": "News now in Launcher",
+      "text": "",
+      "text2": "Thank you to nottTim",
       "image": "https://github.com/NottTim/veyronclient-news-images/blob/main/200w.gif?raw=true"
     },
     {
