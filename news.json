@@ -1,0 +1,39 @@
+{
+  "news": [
+    {
+      "date": "2026-12-12",
+      "tag": "TEST",
+      "title": "TEST NEW REPOSITORIES",
+      "text": ""
+    },
+    {
+      "date": "2026-12-12",
+      "tag": "Performance",
+      "title": "Working on Performance:",
+      "text": "Block Face Culling, Entity Culling, Distant LODS and more!"
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "Media Player",
+      "title": "We are working on a flying Lyrics mod for Veyron",
+      "image": "https://github.com/NottTim/veyronclient-news-images/blob/main/Screenshot%202026-12-11%20234439.png?raw=true",
+      "text": ""
+    },
+    {
+      "date": "2026-12-11",
+      "tag": "Discord",
+      "title": "Our Discord server",
+      "text": "Join us for support and announcements.",
+      "url": "https://discord.gg/6qjPGkfhjS",
+      "image": "https://github.com/NottTim/veyronclient-news-images/blob/main/2y94rgbqas691.jpg?raw=true"
+    },
+    {
+      "date": "2026-12-10",
+      "tag": "ONLINE WEBSITE",
+      "title": "Veyronclient.net is online",
+      "text": "Our website is almost finsihed.\nIf you have anny suggestions tell us.",
+      "url": "https://veyronclient.net",
+      "image": "https://github.com/NottTim/veyronclient-news-images/blob/main/Screenshot%202026-12-11%20231537.png?raw=true"
+    }
+  ]
+}
