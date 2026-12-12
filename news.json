@@ -5,7 +5,8 @@
       "tag": "TEST 2",
       "title": "TEST NEW REPOSITORIE",
       "image": "https://github.com/NottTim/veyronclient-news-images/blob/main/200w.gif?raw=true",
-      "text": ""
+      "text": "",
+      "text2": "test if under text is working"
     },
     {
       "date": "2026-12-12",
