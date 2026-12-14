@@ -1,6 +1,14 @@
 {
   "news": [
     {
+      "date": "2026-12-13",
+      "tag": "News",
+      "title": "Welcome BetaTesters",
+      "text": "Please remember to report Bugs & give suggestions",
+      "text2": "",
+      "image": ""
+    },
+    {
       "title": "LOL thank you back (from nottTim)",
       "image": "https://github.com/NottTim/veyronclient-news-images/blob/main/1ddjplr8ng6h1.gif?raw=true"
     },
