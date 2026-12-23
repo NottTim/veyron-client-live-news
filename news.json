@@ -1,5 +1,11 @@
 {
   "news": [
+            {
+      "date": "2026-12-23",
+      "tag": "Veyron",
+      "title": "Update",
+      "text": "New big VeyronUpdate, A lot of new Features."
+    },
         {
       "date": "2026-12-18",
       "tag": "Discord",
