@@ -1,5 +1,11 @@
 {
   "news": [
+             {
+      "date": "2026-12-26",
+      "tag": "Update",
+      "title": "VersionChanger",
+      "text": "We now have a version Changer. For more Updates go to our Discord."
+    },
             {
       "date": "2026-12-23",
       "tag": "Veyron",
