@@ -1,5 +1,11 @@
 {
   "news": [
+                 {
+      "date": "2026-12-27",
+      "tag": "Discord",
+      "title": "New Update-Logs",
+      "text": "Check out new Features & Bug-fixes in #Update-Logs"
+    },
              {
       "date": "2026-12-26",
       "tag": "Update",
