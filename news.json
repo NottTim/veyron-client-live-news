@@ -1,5 +1,13 @@
 {
   "news": [
+     {
+      "date": "2026-12-30",
+      "tag": "Veyron",
+      "title": "Veyron Client V1 is Coming Soon!",
+      "text": "We're thankfull for all the Support! We will be working more on User experience, then release. If you want to catch up on whats going on Check the Discord https://discord.gg/6qjPGkfhjS .",
+      "url": "https://veyronclient.net",
+      "image": "https://github.com/zqwhw/Images/blob/185607a668bcf667b34bf53b7455aee797774f74/Thumbnail1.png"
+     },
                  {
       "date": "2026-12-27",
       "tag": "Discord",
